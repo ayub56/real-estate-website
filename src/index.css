@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Modern Real Estate Design System - Blue & Green Accents */
+
+@layer base {
+  :root {
+    /* Background & Surface Colors */
+    --background: 0 0% 100%;
+    --foreground: 210 15% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 210 15% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 15% 15%;
+
+    /* Brand Colors - Real Estate Blue & Green */
+    --primary: 213 94% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 158 64% 52%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Accent & Complementary */
+    --accent: 210 40% 96%;
+    --accent-foreground: 213 94% 50%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    /* Status & Interactive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 213 94% 50%;
+
+    /* Design System Tokens */
+    --radius: 0.75rem;
+
+    /* Real Estate Specific Colors */
+    --real-estate-blue: 213 94% 50%;
+    --real-estate-green: 158 64% 52%;
+    --real-estate-light-blue: 213 94% 96%;
+    --real-estate-light-green: 158 64% 96%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--real-estate-blue)), hsl(var(--real-estate-green)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--real-estate-blue) / 0.9), hsl(var(--real-estate-green) / 0.9));
+    --gradient-card: linear-gradient(to bottom, hsl(var(--background)), hsl(var(--accent)));
+    
+    /* Shadows */
+    --shadow-property: 0 10px 40px -10px hsl(var(--real-estate-blue) / 0.15);
+    --shadow-hero: 0 25px 50px -12px hsl(var(--real-estate-blue) / 0.25);
+    --shadow-card: 0 4px 20px -2px hsl(var(--foreground) / 0.1);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 210 15% 8%;
+    --foreground: 0 0% 95%;
+    --card: 210 15% 10%;
+    --card-foreground: 0 0% 95%;
+    --popover: 210 15% 10%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 213 94% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 158 64% 45%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 15% 15%;
+    --muted-foreground: 215 16% 65%;
+    --accent: 210 15% 15%;
+    --accent-foreground: 0 0% 95%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 15% 20%;
+    --input: 210 15% 20%;
+    --ring: 213 94% 60%;
+
+    /* Dark mode real estate colors */
+    --real-estate-blue: 213 94% 60%;
+    --real-estate-green: 158 64% 45%;
+    --real-estate-light-blue: 213 94% 15%;
+    --real-estate-light-green: 158 64% 15%;
+    
+    /* Dark mode gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--real-estate-blue)), hsl(var(--real-estate-green)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--real-estate-blue) / 0.8), hsl(var(--real-estate-green) / 0.8));
+    --gradient-card: linear-gradient(to bottom, hsl(var(--background)), hsl(var(--accent)));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
